@@ -1,0 +1,20 @@
+{
+  "name": "mako-cms",
+  "private": true,
+  "version": "0.0.1",
+  "description": "Mako CMS - Extensible CMS Framework",
+  "type": "module",
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

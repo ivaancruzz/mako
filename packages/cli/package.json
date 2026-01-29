@@ -1,0 +1,29 @@
+{
+  "name": "@mako/cli",
+  "version": "0.0.1",
+  "description": "Mako CMS CLI - Intelligent Blueprint Orchestrator",
+  "type": "module",
+  "bin": {
+    "mako": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "@clack/prompts": "^0.9.1",
+    "fs-extra": "^11.2.0",
+    "picocolors": "^1.1.1",
+    "execa": "^9.5.2",
+    "chokidar": "^4.0.3",
+    "vite": "^6.0.0",
+    "tsup": "^8.3.6"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.7.3"
+  }
+}

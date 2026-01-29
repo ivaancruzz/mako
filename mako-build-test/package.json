@@ -1,0 +1,20 @@
+{
+  "name": "mako-build-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "mako dev",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@mako/core": "workspace:*",
+    "kysely": "^0.28.0",
+    "kysely-d1": "^0.4.0"
+  },
+  "devDependencies": {
+    "@mako/cli": "workspace:*",
+    "@cloudflare/workers-types": "^4.20250124.0",
+    "wrangler": "^4.0.0",
+    "typescript": "^5.7.3"
+  }
+}
